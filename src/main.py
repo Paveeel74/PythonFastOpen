@@ -1,12 +1,21 @@
-from add_apps import add_app
-from run_apps import run_app
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+
+
+from apps.add_apps import add_app
+from apps.run_apps import run_app
 from clear_console import clear_cmd
-from get_app_names import show_apps
-from delete_apps import delete_app
-from create_combinations import create_combination
-from run_apps_from_combination import run_app_from_combination
-from get_all_combinations import show_all_names_from_combination
-from delete_combinations import delete_combination
+from apps.get_app_names import show_apps
+from apps.delete_apps import delete_app
+from combinations.create_combinations import create_combination
+from combinations.run_apps_from_combination import run_app_from_combination
+from combinations.get_all_combinations import show_all_names_from_combination
+from combinations.delete_combinations import delete_combination
 
 menu = """
 ========================================================

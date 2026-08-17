@@ -1,5 +1,5 @@
 from database.requests_db import add_combination_to_db, get_app_names_from_db 
-from get_app_names import show_apps
+from apps.get_app_names import show_apps
 
 def create_combination():
     try:
